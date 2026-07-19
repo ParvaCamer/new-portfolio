@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+:root {
+  /* Couleurs — Light mode */
+  --bg-primary: #F5F3EE;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #ECE9E1;
+  --text-primary: #211F1B;
+  --text-secondary: #6B6459;
+  --text-tertiary: #9C9488;
+  --border: #DED9CE;
+  --accent: #9A7B4F;
+
+  /* Status */
+  --status-live: #34C759;
+  --status-beta: #F5A623;
+  --status-indev: #8E8E93;
+  --status-planned: #5A5A5E;
+
+  /* Fonts */
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Radius */
+  --radius-xl: 32px;
+}
+
+/*@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #121214;
+    --bg-elevated: #1C1C1F;
+    --bg-subtle: #26262A;
+    --text-primary: #EDEDEF;
+    --text-secondary: #8E8E93;
+    --text-tertiary: #5A5A5E;
+    --border: #2C2C30;
+    --accent: #C8A97E;
+  }
+}*/
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.has-margin-auto {
+  margin: 0 auto;
+}
+
+/* Typographie — Inter */
+.text-hero {
+  font-size: 3.25em;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 110%;
+}
+
+.text-h2 {
+  font-size: 6.6em;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+
+.text-h3 {
+  font-size: 1.125em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 140%;
+}
+
+.text-subhead {
+  font-size: 1.125em;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.text-body {
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 160%;
+}
+
+.text-body-s {
+  font-size: 0.875em;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.text-nav {
+  font-size: 0.9375em;
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.text-button {
+  font-size: 0.9375em;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.text-caption {
+  font-size: 0.75em;
+  font-weight: 400;
+  line-height: 140%;
+}
+
+/* Typographie — Instrument Serif */
+.text-accent {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* Typographie — JetBrains Mono */
+.text-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875em;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.text-badge {
+  font-family: var(--font-mono);
+  font-size: 0.625em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.text-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+  font-weight: 400;
+}
+
+.text-meta {
+  font-family: var(--font-mono);
+  font-size: 0.6875em;
+  font-weight: 400;
+}
+
+.text-counter {
+  font-family: var(--font-mono);
+  font-size: 28.8em;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.has-stroke {
+  -webkit-text-stroke: 1px var(--border);
+  color: transparent;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.project-tag {
+  display: flex;
+  justify-content: center;
+  font-weight: 500;
+  padding-top: .375rem;
+  padding-bottom: .375rem;
+  border-radius: .5rem;
+  color: var(--bg-elevated);
+}
